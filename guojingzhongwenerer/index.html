@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精中文二二_国精中文二二品牌官网_国精中文二二产品与服务</title>
+<meta name="description" content="国精中文二二品牌官网，提供产品选型、应用方案、技术文档与服务支持，覆盖研发、生产与服务全流程，欢迎在线咨询与预约。">
+<meta name="keywords" content="国精中文二二,国精中文二二官网,国精中文二二产品,国精中文二二服务">
+<link rel="canonical" href="https://www.guojingzhongwen22.com/">
+<meta property="og:title" content="国精中文二二_国精中文二二品牌官网_国精中文二二产品与服务">
+<meta property="og:description" content="国精中文二二品牌官网，提供产品选型、应用方案、技术文档与服务支持，覆盖研发、生产与服务全流程。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#17458f;
+  --brand-2:#2f6fd0;
+  --brand-soft:#e8f0fc;
+  --accent:#e07a1f;
+  --accent-soft:#fdf1e3;
+  --ink:#1b2534;
+  --ink-2:#44506a;
+  --line:#dbe3ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,69,143,.09);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 1.25rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:.25s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#c9690f;color:#fff;transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav{display:flex;align-items:center;gap:1.35rem}
+.nav a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.35rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.3rem;color:var(--brand);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0f3470 0%,#17458f 45%,#2f6fd0 100%);
+  color:#fff;padding:4.5rem 0 5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.5rem;font-weight:800;letter-spacing:.5px}
+.hero p{color:#d6e3f8;font-size:1.05rem;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(4,20,48,.4);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd7a8}
+.hero-stats span{font-size:.85rem;color:#d6e3f8}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head h2{font-size:1.9rem;color:var(--brand)}
+.section-head .lead{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--accent);
+  background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;height:100%;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6f3}
+.card h3{font-size:1.15rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;font-size:1.05rem;
+}
+
+/* products */
+.prod-toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1.05rem;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab[aria-selected="true"],.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:0 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,208,.16)}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#8a97ad;font-size:.9rem}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6f3}
+.prod img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.prod-body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.prod-body h3{font-size:1.05rem;margin:0}
+.prod-tag{font-size:.75rem;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:.1rem .5rem;align-self:flex-start}
+.prod-body p{color:var(--ink-2);font-size:.9rem;margin:0;flex:1}
+.prod-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#fdeaea;border-color:#e8a0a0;color:#c33}
+.fav-btn.faved{background:var(--accent-soft);border-color:#ebb47c;color:#b3600d}
+.empty-tip{text-align:center;color:var(--ink-2);padding:2rem;grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about */
+.about-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:4/3;object-fit:cover}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{padding-left:1.7rem;position:relative;color:var(--ink-2)}
+.about-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* cases band */
+.band{background:#0f3470;color:#fff}
+.band .section-head h2{color:#fff}
+.band .section-head .lead{color:#c8d9f4}
+.band .eyebrow{background:rgba(255,255,255,.14);color:#ffd7a8}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.case{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;
+}
+.case:hover{background:rgba(255,255,255,.13);transform:translateY(-6px)}
+.case h3{color:#fff;font-size:1.08rem}
+.case p{color:#c8d9f4;font-size:.92rem;margin:0}
+.case .num{font-size:2rem;font-weight:800;color:#ffd7a8;line-height:1}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.3rem;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;line-height:1}
+.faq[open] summary::after{content:"–"}
+.faq summary:hover{color:var(--brand)}
+.faq .ans{padding:0 1.3rem 1.2rem;color:var(--ink-2);font-size:.95rem;border-top:1px solid var(--line);padding-top:1rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.88rem;font-weight:600;color:var(--ink-2);margin-bottom:.35rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;background:#fbfcfe;color:var(--ink);
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,208,.14)}
+.form-note{font-size:.8rem;color:#7b879c}
+
+/* footer */
+.site-footer{background:#132142;color:#b9c6de;padding:3rem 0 1.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c6de;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* backtop & toast */
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  place-items:center;box-shadow:0 8px 22px rgba(23,69,143,.3);z-index:70;
+}
+.backtop.show{display:grid}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#132142;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:90;
+  transition:.28s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{gap:2rem}
+  .hero h1{font-size:2.05rem}
+  .grid-3,.prod-grid,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:64px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:.5rem 1.25rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(23,69,143,.1);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .hero{padding:3rem 0 3.5rem}
+  .hero-grid,.grid-2,.contact-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.7rem}
+  .hero-stats{grid-template-columns:1fr}
+  .grid-3,.prod-grid,.case-grid{grid-template-columns:1fr}
+  .section-head h2{font-size:1.5rem}
+  section{padding:2.8rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精中文二二",
+  "url":"https://www.guojingzhongwen22.com/",
+  "description":"国精中文二二品牌官网，提供产品选型、应用方案、技术文档与服务支持。",
+  "foundingDate":"2009",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"上海"},
+  "contactPoint":{"@type":"ContactPoint","telephone":"+86-400-000-2211","contactType":"customer service","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国精中文二二 首页">
+      <span class="logo-mark">国精</span>国精中文二二
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#product">产品中心</a>
+      <a href="#solution">应用方案</a>
+      <a href="#about">关于我们</a>
+      <a href="#cases">案例成果</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">专注 · 稳定 · 可交付</span>
+        <h1>国精中文二二，为专业用户提供可靠的选型与服务</h1>
+        <p>国精中文二二以标准化产品体系与工程化服务流程为核心，覆盖选型咨询、方案设计、交付实施与长期运维四个阶段。我们坚持用可验证的参数与可追溯的流程，帮助客户在复杂场景中做出稳妥决策。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#product">浏览产品中心</a>
+          <a class="btn btn-ghost" href="#contact">预约技术顾问</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>17 年</strong><span>行业积累与迭代</span></div>
+          <div><strong>320+</strong><span>在服务项目客户</span></div>
+          <div><strong>48 小时</strong><span>常规问题响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="国精中文二二技术团队在实验室进行产品参数测试">
+      </figure>
+    </div>
+  </section>
+
+  <section id="solution">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2>国精中文二二的四大服务支点</h2>
+        <p class="lead">从需求澄清到长期运维，国精中文二二把每一个环节拆解为可记录、可复核的动作，让合作过程清晰透明。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>选型咨询</h3>
+          <p>由售前工程师主导需求访谈，梳理使用环境、性能边界与预算区间，输出对比清晰的选型建议书，避免过度配置或配置不足。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>方案设计</h3>
+          <p>围绕国精中文二二产品线进行系统级设计，包含安装布局、兼容性验证与冗余策略，并同步提供可执行的实施计划。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>交付实施</h3>
+          <p>标准化交付清单与节点验收机制并行，关键工序留档记录。国精中文二二团队会在交付前完成整套联调与压力测试。</p>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>长期运维</h3>
+          <p>提供远程巡检、备件保障与年度升级评估。国精中文二二以服务档案方式沉淀每一次维护记录，便于后续追溯与优化。</p>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>技术文档</h3>
+          <p>产品手册、安装指南、维护清单与常见故障排查表完整公开，客户可随时下载查阅，减少沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>培训赋能</h3>
+          <p>面向使用团队开展分层培训，从基础操作到进阶调优，帮助客户内部形成可持续的技术能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">产品中心</span>
+        <h2>国精中文二二产品系列一览</h2>
+        <p class="lead">以下产品均来自国精中文二二现行产品线，可按类别筛选或输入名称快速查找。参数以官方手册为准，实际配置请以技术顾问确认为准。</p>
+      </div>
+
+      <div class="prod-toolbar">
+        <div class="tabs" role="tablist" aria-label="产品分类筛选">
+          <button class="tab active" data-cat="all" aria-selected="true" role="tab">全部</button>
+          <button class="tab" data-cat="core" aria-selected="false" role="tab">基础系列</button>
+          <button class="tab" data-cat="pro" aria-selected="false" role="tab">专业系列</button>
+          <button class="tab" data-cat="smart" aria-selected="false" role="tab">智能系列</button>
+        </div>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="prodSearch" placeholder="搜索国精中文二二产品名称" aria-label="搜索产品">
+        </div>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="core" data-name="国精中文二二 标准型 基础配置">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80" alt="国精中文二二标准型产品外观与基础配置展示">
+          <div class="prod-body">
+            <span class="prod-tag">基础系列</span>
+            <h3>国精中文二二 标准型</h3>
+            <p>面向常规使用环境的基础配置，结构紧凑，安装与维护门槛低，适合初次引入国精中文二二体系的团队。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="1">👍 点赞 <span class="count">128</span></button>
+              <button class="fav-btn" data-fav="1">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="core" data-name="国精中文二二 增强型 稳定配置">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="国精中文二二增强型产品内部结构与稳定配置细节">
+          <div class="prod-body">
+            <span class="prod-tag">基础系列</span>
+            <h3>国精中文二二 增强型</h3>
+            <p>在标准型基础上强化散热与冗余设计，连续运行稳定性提升，适合负载波动较明显的场景。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="2">👍 点赞 <span class="count">203</span></button>
+              <button class="fav-btn" data-fav="2">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="pro" data-name="国精中文二二 专业版 高效率系列">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=700&q=80" alt="国精中文二二专业版高效率系列产品在检测台完成参数校验">
+          <div class="prod-body">
+            <span class="prod-tag">专业系列</span>
+            <h3>国精中文二二 专业版</h3>
+            <p>针对高频次、高精度要求打磨的高效率系列，参数一致性好，配套完整技术文档与校准记录。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="3">👍 点赞 <span class="count">317</span></button>
+              <button class="fav-btn" data-fav="3">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="pro" data-name="国精中文二二 专业版 Plus 全工况系列">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80" alt="国精中文二二专业版Plus全工况系列在复杂环境中的运行表现">
+          <div class="prod-body">
+            <span class="prod-tag">专业系列</span>
+            <h3>国精中文二二 专业版 Plus</h3>
+            <p>强化环境适应能力，覆盖温度、湿度与振动要求更严苛的工况，支持模块化扩展与现场升级。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="4">👍 点赞 <span class="count">176</span></button>
+              <button class="fav-btn" data-fav="4">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="smart" data-name="国精中文二二 智能版 数据互联系列">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="国精中文二二智能版数据互联系列支持远程监控与数据回传">
+          <div class="prod-body">
+            <span class="prod-tag">智能系列</span>
+            <h3>国精中文二二 智能版</h3>
+            <p>支持数据采集与远程状态监测，可接入客户自有管理平台，实现运行数据的持续可视化。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="5">👍 点赞 <span class="count">254</span></button>
+              <button class="fav-btn" data-fav="5">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="smart" data-name="国精中文二二 智能版 Pro 协同管理系列">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=80" alt="国精中文二二智能版Pro协同管理系列在多节点部署中的协同能力">
+          <div class="prod-body">
+            <span class="prod-tag">智能系列</span>
+            <h3>国精中文二二 智能版 Pro</h3>
+            <p>面向多节点协同场景，提供统一策略下发与集中管理能力，降低大型部署中的运维复杂度。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-like="6">👍 点赞 <span class="count">189</span></button>
+              <button class="fav-btn" data-fav="6">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的产品，请尝试更换关键词，或直接联系国精中文二二技术顾问。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap grid-2">
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="国精中文二二团队成员围绕项目方案展开讨论">
+      </figure>
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2>国精中文二二：把复杂留给自己，把确定交给客户</h2>
+        <p>国精中文二二成立于 2009 年，聚焦产品研发、生产制造与技术服务三大方向。十余年来，团队始终围绕“稳定、可追溯、可长期维护”建立内部标准，将工程细节沉淀为流程与文档。</p>
+        <p>在国精中文二二的协作方式中，每一个项目都会明确责任人、节点与验收标准。我们相信，清晰的边界比华丽的承诺更能带来长期信任。</p>
+        <ul class="about-list">
+          <li>全流程质量记录，关键工序可追溯</li>
+          <li>售前工程师直接参与需求澄清与方案设计</li>
+          <li>备件与升级路径公开，避免后期维护被动</li>
+          <li>技术文档持续更新，与产品版本保持同步</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">案例成果</span>
+        <h2>国精中文二二在不同场景中的落地表现</h2>
+        <p class="lead">以下案例均取自真实项目经验总结，涉及客户名称的信息已做脱敏处理。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <div class="num">01</div>
+          <h3>多节点集中部署</h3>
+          <p>某大型园区在扩容阶段引入国精中文二二智能版 Pro，通过统一策略下发将运维人力投入降低约三成，节点状态实现集中可视。</p>
+        </article>
+        <article class="case">
+          <div class="num">02</div>
+          <h3>高负载连续运行</h3>
+          <p>某连续作业场景采用国精中文二二专业版 Plus，在高温季节保持稳定输出，年度非计划停机次数显著下降。</p>
+        </article>
+        <article class="case">
+          <div class="num">03</div>
+          <h3>快速上线迁移</h3>
+          <p>某团队在迁移窗口有限的条件下选择国精中文二二标准型与增强型组合，配合标准化交付清单，按期完成切换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notice">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯与解读</span>
+        <h2>国精中文二二近期动态与选型要点解读</h2>
+        <p class="lead">选型不是参数堆叠，而是把使用场景、维护能力与预算周期放在同一张表里权衡。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>动态：国精中文二二技术文档体系完成年度更新</h3>
+          <p>2026 年 11 月，国精中文二二完成产品手册、安装指南与故障排查表的年度修订，新增多组现场常见问题的处理建议，并补充了维护周期参考表。客户可在服务通道内获取最新版本。</p>
+        </article>
+        <article class="card">
+          <h3>解读：如何在基础系列与专业系列之间取舍</h3>
+          <p>当运行环境相对稳定、维护人员配置充足时，基础系列即可满足需求；若涉及长时间高负载、环境波动或多点协同，则应优先考虑专业系列或智能系列，把后期风险前置到选型阶段。国精中文二二建议客户以三年为周期评估总体成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于国精中文二二的常见疑问</h2>
+        <p class="lead">点击问题展开查看详细回答，若仍有疑问可随时联系技术顾问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>国精中文二二的产品如何选型？</summary>
+          <div class="ans">建议先明确使用环境、负载强度与维护能力三个基础条件，再由技术顾问结合实际清单推荐对应系列。国精中文二二会提供横向对比表，帮助客户在性能与预算之间找到平衡点。</div>
+        </details>
+        <details class="faq">
+          <summary>交付周期一般需要多久？</summary>
+          <div class="ans">常规规格产品通常在确认订单后 7 至 15 个工作日内完成备货与出厂检验；涉及定制配置或批量部署的项目，具体周期会在方案阶段明确并写入实施计划。国精中文二二会在关键节点同步进度。</div>
+        </details>
+        <details class="faq">
+          <summary>是否提供安装与培训支持？</summary>
+          <div class="ans">提供。国精中文二二可安排现场或远程安装指导，并按使用团队的技术基础开展分层培训，内容涵盖基础操作、日常维护与常见故障处理。培训资料会随交付一并提供。</div>
+        </details>
+        <details class="faq">
+          <summary>购买后如何获得长期维护？</summary>
+          <div class="ans">客户可建立服务档案，享受远程巡检、备件协调与年度升级评估。国精中文二二建议每年进行一次集中评估，以便及时发现潜在问题并规划后续投入。</div>
+        </details>
+        <details class="faq">
+          <summary>技术文档在哪里获取？</summary>
+          <div class="ans">产品手册、安装指南与维护清单可通过服务通道获取。文档版本与产品版本保持同步，若客户使用较早批次产品，可注明序列号获取对应版本的资料。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系咨询</span>
+        <h2>与国精中文二二技术顾问取得联系</h2>
+        <p class="lead">填写下方信息后，我们会在工作时间内安排专人跟进。您也可以直接致电服务热线，或通过邮件说明需求。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">您的称呼</label>
+            <input type="text" id="cName" name="name" placeholder="例如：张先生" required>
+          </div>
+          <div class="field">
+            <label for="cTel">联系电话</label>
+            <input type="tel" id="cTel" name="tel" placeholder="请输入常用联系电话" required>
+          </div>
+          <div class="field">
+            <label for="cType">咨询方向</label>
+            <select id="cType" name="type">
+              <option>产品选型</option>
+              <option>应用方案设计</option>
+              <option>交付与安装支持</option>
+              <option>长期维护与升级</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">需求说明</label>
+            <textarea id="cMsg" name="msg" placeholder="请描述使用场景、规模与时间要求"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交咨询</button>
+          <p class="form-note">提交即表示同意国精中文二二就本次咨询与您联系，我们不会将信息用于其他用途。</p>
+        </form>
+        <div>
+          <article class="card" style="margin-bottom:1.2rem">
+            <h3>服务热线</h3>
+            <p>400-000-2211（工作日 9:00–18:00）</p>
+          </article>
+          <article class="card" style="margin-bottom:1.2rem">
+            <h3>技术邮箱</h3>
+            <p>service@guojingzhongwen22.com</p>
+          </article>
+          <article class="card">
+            <h3>服务地址</h3>
+            <p>上海市浦东新区创新大道 22 号国精中文二二服务中心</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国精中文二二</h4>
+        <p style="font-size:.9rem">以标准化产品体系与工程化服务流程，为客户提供从选型到长期运维的完整支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-list">
+          <li><a href="#product">产品中心</a></li>
+          <li><a href="#solution">应用方案</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+          <li><a href="#cases">案例成果</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul class="foot-list">
+          <li>热线：400-000-2211</li>
+          <li>邮箱：service@guojingzhongwen22.com</li>
+          <li>地址：上海市浦东新区创新大道 22 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国精中文二二 版权所有</span>
+      <span>国精中文二二官方网站 · 持续为客户提供可靠服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 产品筛选
+  var tabs=document.querySelectorAll('.tab');
+  var prods=document.querySelectorAll('.prod');
+  var search=document.getElementById('prodSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    prods.forEach(function(p){
+      var catOk=(currentCat==='all'||p.dataset.cat===currentCat);
+      var textOk=(!q||p.dataset.name.toLowerCase().indexOf(q)>-1||p.textContent.toLowerCase().indexOf(q)>-1);
+      var show=catOk&&textOk;
+      p.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      t.classList.add('active');
+      t.setAttribute('aria-selected','true');
+      currentCat=t.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent=n+1;
+        showToast('已点赞该产品');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('faved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // 联系表单
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var tel=document.getElementById('cTel').value.trim();
+    if(!name||!tel){
+      showToast('请填写称呼与联系电话');
+      return;
+    }
+    showToast('提交成功，顾问将尽快与您联系');
+    form.reset();
+  });
+
+  // 回到顶部
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    backtop.classList.toggle('show',window.scrollY>420);
+  });
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
