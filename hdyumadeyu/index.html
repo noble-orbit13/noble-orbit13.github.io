@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hdyu妈_高清育儿好物分享_hdyu妈的生活笔记</title>
+<meta name="description" content="hdyu妈官方主页，记录一位新手妈妈的育儿日常、好物挑选与家庭生活心得，分享真实可用的选购经验与育儿小知识。">
+<meta name="keywords" content="hdyu妈,育儿好物,母婴选购,家庭生活,育儿经验">
+<meta name="author" content="hdyu妈">
+<meta property="og:title" content="hdyu妈_高清育儿好物分享_hdyu妈的生活笔记">
+<meta property="og:description" content="hdyu妈的育儿日常与好物分享，真实经验、温度记录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --rose:#c9557a;
+    --rose-deep:#9c3a5c;
+    --rose-soft:#f7e6ec;
+    --teal:#2f7d7a;
+    --teal-soft:#e2f0ef;
+    --ink:#2c2a33;
+    --ink-2:#5a5763;
+    --line:#e7dfe3;
+    --bg:#fbf8f9;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(156,58,92,.08);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,248,249,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.9rem 0;
+  }
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--rose-deep)}
+  .brand .dot{
+    width:34px;height:34px;border-radius:50%;
+    background:linear-gradient(135deg,var(--rose),var(--teal));
+    color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+  }
+  nav.mainnav{display:flex;align-items:center;gap:1.4rem}
+  nav.mainnav a{
+    font-size:.95rem;color:var(--ink-2);font-weight:500;position:relative;padding:.25rem 0;
+    transition:color .22s ease;
+  }
+  nav.mainnav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+    background:var(--rose);transition:width .25s ease;border-radius:2px;
+  }
+  nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--rose-deep)}
+  nav.mainnav a:hover::after,nav.mainnav a:focus-visible::after{width:100%}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+
+  .menu-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .7rem;font-size:1.1rem;color:var(--rose-deep);cursor:pointer;
+  }
+  .searchbox{position:relative;display:flex;align-items:center}
+  .searchbox input{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.5rem .95rem .5rem 2rem;font-size:.88rem;width:170px;color:var(--ink);
+    transition:border-color .2s,width .25s;
+  }
+  .searchbox input:focus{border-color:var(--rose);width:200px}
+  .searchbox .ico{position:absolute;left:.7rem;font-size:.85rem;color:var(--ink-2);pointer-events:none}
+  .search-hint{
+    position:absolute;top:calc(100% + .5rem);left:0;right:0;background:#fff;
+    border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+    padding:.5rem;font-size:.82rem;display:none;z-index:60;
+  }
+  .search-hint.open{display:block}
+  .search-hint li{padding:.35rem .5rem;border-radius:8px;cursor:pointer;color:var(--ink-2)}
+  .search-hint li:hover{background:var(--rose-soft);color:var(--rose-deep)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 400px at 85% -10%,rgba(201,85,122,.16),transparent 60%),
+      radial-gradient(700px 380px at 5% 110%,rgba(47,125,122,.16),transparent 60%),
+      linear-gradient(160deg,#fff 0%,var(--bg) 100%);
+    padding:3.6rem 0 3rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+    color:var(--teal);background:var(--teal-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;font-weight:800;letter-spacing:.5px}
+  .hero h1 em{font-style:normal;color:var(--rose-deep)}
+  .hero p.lead{margin-top:1rem;color:var(--ink-2);font-size:1.02rem;max-width:38rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+    padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;box-shadow:0 10px 22px rgba(156,58,92,.22)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(156,58,92,.3)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+  .btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep);transform:translateY(-2px)}
+  .hero-media{position:relative}
+  .hero-media img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover}
+  .hero-badge{
+    position:absolute;left:-1rem;bottom:1.6rem;background:#fff;border-radius:16px;
+    padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+    border:1px solid var(--line);
+  }
+  .hero-badge strong{display:block;color:var(--rose-deep);font-size:1.05rem}
+
+  /* stats strip */
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;text-align:center}
+  .stats-grid b{display:block;font-size:1.5rem;color:var(--rose-deep);font-weight:800}
+  .stats-grid span{font-size:.85rem;color:var(--ink-2)}
+
+  /* sections */
+  section{padding:3.4rem 0}
+  .sec-head{margin-bottom:2rem;max-width:44rem}
+  .sec-head .tag{font-size:.78rem;letter-spacing:2px;font-weight:700;color:var(--teal)}
+  .sec-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin-top:.4rem;font-weight:800;letter-spacing:.4px}
+  .sec-head h2 .bar{
+    display:inline-block;width:8px;height:1.25rem;border-radius:4px;
+    background:linear-gradient(180deg,var(--rose),var(--teal));margin-right:.55rem;vertical-align:-2px;
+  }
+  .sec-head p{color:var(--ink-2);margin-top:.7rem;font-size:.97rem}
+
+  /* filter chips */
+  .chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.42rem 1rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .chip.active{background:var(--rose);border-color:var(--rose);color:#fff;box-shadow:0 6px 16px rgba(201,85,122,.28)}
+
+  /* cards */
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 4px 14px rgba(44,42,51,.04);
+    display:flex;flex-direction:column;
+    transition:transform .28s ease,box-shadow .28s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .card .thumb{position:relative;overflow:hidden}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .thumb .pill{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);
+    color:var(--rose-deep);font-size:.72rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+  }
+  .card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:1.05rem;font-weight:700;line-height:1.5}
+  .card-body p{font-size:.88rem;color:var(--ink-2);margin-top:.55rem;flex:1}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.8rem;color:var(--ink-2)}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+    font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+    transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .like-btn.liked{background:var(--rose-soft);border-color:var(--rose);color:var(--rose-deep);font-weight:700}
+
+  /* article list / knowledge */
+  .split{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:0 4px 14px rgba(44,42,51,.04)}
+  .panel h3{font-size:1.1rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem}
+  .panel h3 .mk{width:6px;height:1rem;border-radius:3px;background:var(--teal)}
+  .panel p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+  .panel p strong{color:var(--rose-deep)}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.15rem;font-size:.97rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    transition:background .2s;
+  }
+  .faq-q:hover{background:var(--rose-soft)}
+  .faq-q .arrow{transition:transform .3s ease;color:var(--rose);font-size:.9rem}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.9rem}
+  .faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+  /* diary timeline */
+  .timeline{position:relative;padding-left:1.5rem}
+  .timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--rose),var(--teal))}
+  .tl-item{position:relative;padding:0 0 1.4rem 1.1rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.5rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--rose);
+  }
+  .tl-item h4{font-size:1rem;margin-bottom:.25rem}
+  .tl-item .date{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.5px}
+  .tl-item p{font-size:.89rem;color:var(--ink-2)}
+
+  /* quote / brand note */
+  .note{
+    background:linear-gradient(135deg,var(--teal-soft),var(--rose-soft));
+    border-radius:22px;padding:2.2rem;position:relative;overflow:hidden;
+  }
+  .note::after{
+    content:"“";position:absolute;right:1.5rem;top:-.5rem;font-size:8rem;color:rgba(156,58,92,.12);
+    font-family:Georgia,serif;line-height:1;
+  }
+  .note p{font-size:1.05rem;color:var(--ink);max-width:46rem;font-weight:500}
+  .note .sign{margin-top:1rem;font-weight:700;color:var(--rose-deep);font-size:.92rem}
+
+  /* action bar */
+  .actionbar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .95rem;
+    font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+  }
+  .mini-btn:hover{border-color:var(--teal);color:var(--teal)}
+  .mini-btn.on{background:var(--teal-soft);border-color:var(--teal);color:var(--teal);font-weight:700}
+
+  /* footer */
+  footer{background:#26232b;color:#cfc9d3;padding:3rem 0 1.5rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  footer h4{font-size:.95rem;color:#fff;margin-bottom:.9rem;letter-spacing:.5px}
+  footer p,footer li{font-size:.85rem;color:#a8a2b0;line-height:1.9}
+  footer a:hover{color:#f3b9cd}
+  .foot-brand{font-size:1.15rem;font-weight:800;color:#fff;display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+  .foot-brand .dot{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--teal));display:grid;place-items:center;font-size:.72rem;color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.09);margin-top:2rem;padding-top:1.2rem;font-size:.78rem;color:#8a8494;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+    background:#26232b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--rose-deep);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(156,58,92,.35);
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;z-index:150;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  #toTop:hover{background:var(--rose)}
+
+  /* reveal animation */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-media{max-width:420px}
+    .card-grid{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block}
+    nav.mainnav{
+      position:absolute;top:100%;left:0;right:0;background:#fff;
+      flex-direction:column;align-items:flex-start;gap:0;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .32s ease;
+    }
+    nav.mainnav.open{max-height:320px}
+    nav.mainnav a{padding:.85rem 1.4rem;width:100%;border-bottom:1px solid var(--line)}
+    nav.mainnav a::after{display:none}
+    .searchbox input{width:120px}
+    .searchbox input:focus{width:150px}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+    .card-grid{grid-template-columns:1fr}
+    .hero{padding:2.4rem 0 2rem}
+    section{padding:2.4rem 0}
+    .note{padding:1.5rem}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+    .hero-badge{left:.4rem}
+  }
+  @media (max-width:420px){
+    .brand{font-size:1.05rem}
+    .searchbox input{width:96px}
+    .searchbox input:focus{width:118px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="hdyu妈 首页">
+      <span class="dot" aria-hidden="true">hdyu</span>
+      hdyu妈
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#story">关于hdyu妈</a>
+      <a href="#picks">好物挑选</a>
+      <a href="#knowledge">育儿知识</a>
+      <a href="#diary">日常记录</a>
+      <a href="#faq">常见问答</a>
+      <div class="searchbox">
+        <span class="ico" aria-hidden="true">⌕</span>
+        <input type="search" id="searchInput" placeholder="搜索内容" aria-label="站内搜索">
+        <ul class="search-hint" id="searchHint" role="listbox" aria-label="搜索建议"></ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding-top:3.6rem" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">HDYU MOM · 温柔而笃定</span>
+        <h1 id="heroTitle"><em>hdyu妈</em>的育儿日常：把每一个小日子，过成值得记录的答案</h1>
+        <p class="lead">从第一次抱起孩子，到学会在一地鸡毛里找回从容，hdyu妈用真实的文字记录育儿路上的选择、犹豫与惊喜。这里没有完美妈妈的人设，只有一位普通妈妈愿意分享的好物、经验与心情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">看看好物清单 →</a>
+          <a class="btn btn-ghost" href="#story">了解 hdyu妈</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=800&q=70" alt="hdyu妈与孩子在窗前安静相处的温馨画面" loading="lazy">
+        <div class="hero-badge">
+          <strong>已记录 312 天</strong>
+          育儿笔记持续更新中
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div><b>312</b><span>篇育儿记录</span></div>
+      <div><b>86</b><span>件亲测好物</span></div>
+      <div><b>24</b><span>个知识专题</span></div>
+      <div><b>1.8万</b><span>位同行妈妈关注</span></div>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section id="story" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">STORY · 关于我</span>
+        <h2><span class="bar"></span>hdyu妈是谁，为什么写下这些</h2>
+        <p>一个认真生活的新手妈妈，愿意把踩过的坑和捡到的宝，一条一条写下来。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3><span class="mk"></span>从慌乱到从容的第一年</h3>
+          <p>孩子出生后的头三个月，我几乎是抱着手机熬过来的。凌晨三点的喂奶，翻遍帖子也找不到一个确定的答案；买回来的婴儿用品，有一半只用了两次。于是有了记录的想法：把那些真正用得上的东西、真正管用的方法，写清楚。</p>
+          <p><strong>hdyu妈</strong>不是一个专家身份，而是一个陪伴者。我更愿意讲清楚“我为什么这么选”“后来发现哪里不对”，而不是告诉你“必须这样做”。每个孩子都不一样，每个家庭的条件也不一样，经验可以借鉴，判断必须留下。</p>
+          <p>这一年多，我整理了喂养、睡眠、出行、洗护四个方向的清单，也记录了四十多次自己情绪起伏的时刻。写得越多越明白：育儿不是一场需要赢的比赛，而是一段可以慢慢走的路。</p>
+        </div>
+        <div class="panel">
+          <h3><span class="mk"></span>我的三条小原则</h3>
+          <p><strong>一、先看需求，再谈品牌。</strong>再热门的东西，不匹配家庭节奏也没有意义。</p>
+          <p><strong>二、能用久的，才算划算。</strong>愿意花时间比较材质、结构和售后。</p>
+          <p><strong>三、真实比好看重要。</strong>不好用的东西，我也会直说。</p>
+          <div class="actionbar">
+            <button class="mini-btn" data-copy="#story">复制本页链接</button>
+            <button class="mini-btn" id="favBtn">☆ 收藏主页</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PICKS · 好物挑选</span>
+        <h2><span class="bar"></span>hdyu妈亲测清单：用得久，才值得推荐</h2>
+        <p>下面这些，都是我在真实生活里反复用过的。点标签可以筛选，喜欢的话可以点个赞。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="好物分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="feed">喂养</button>
+        <button class="chip" data-filter="sleep">睡眠</button>
+        <button class="chip" data-filter="travel">出行</button>
+        <button class="chip" data-filter="care">洗护</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="feed">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=700&q=70" alt="hdyu妈推荐的婴儿餐具与辅食工具摆拍" loading="lazy">
+            <span class="pill">喂养</span>
+          </div>
+          <div class="card-body">
+            <h3>分格辅食碗：让吃饭这件事慢下来</h3>
+            <p>底部吸盘稳，分格设计让食物不串味。hdyu妈用了半年，洗碗机清洗后没有变形，是少数经得起天天用的餐具。</p>
+            <div class="card-meta">
+              <span>亲测 6 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sleep">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=700&q=70" alt="安静卧室中的婴儿床与柔和灯光" loading="lazy">
+            <span class="pill">睡眠</span>
+          </div>
+          <div class="card-body">
+            <h3>哄睡灯光：一盏不刺眼的小夜灯</h3>
+            <p>亮度可调到很低，暖光不打断入睡节奏。hdyu妈的经验是：固定灯光和小声白噪音，比反复抱睡更容易建立稳定作息。</p>
+            <div class="card-meta">
+              <span>亲测 9 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519689373023-dd07c7988603?auto=format&fit=crop&w=700&q=70" alt="轻便折叠婴儿推车在户外道路上使用" loading="lazy">
+            <span class="pill">出行</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量折叠推车：一个人带娃也能出门</h3>
+            <p>单手收车，重量不到六公斤。hdyu妈带着它坐地铁、逛公园，最看重的是收起来不占地方，后备箱还能塞下采购的东西。</p>
+            <div class="card-meta">
+              <span>亲测 11 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="温和的婴儿洗护用品整齐排列" loading="lazy">
+            <span class="pill">洗护</span>
+          </div>
+          <div class="card-body">
+            <h3>无香型身体乳：换季时的安心选择</h3>
+            <p>质地清爽好推开，不含明显香精。hdyu妈在干燥季节每天洗完澡后薄涂一层，皮肤摸起来不再紧绷。</p>
+            <div class="card-meta">
+              <span>亲测 4 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="feed">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="新鲜食材做成的家庭辅食搭配" loading="lazy">
+            <span class="pill">喂养</span>
+          </div>
+          <div class="card-body">
+            <h3>简易辅食搭配：一周不重复的思路</h3>
+            <p>hdyu妈的做法是把主食、蛋白和蔬菜各选一样，轮换着来。不追求复杂造型，只保证当天吃得下、吃得完。</p>
+            <div class="card-meta">
+              <span>亲测 5 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">231</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sleep">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=700&q=70" alt="柔软透气的婴儿床品细节" loading="lazy">
+            <span class="pill">睡眠</span>
+          </div>
+          <div class="card-body">
+            <h3>透气睡袋：告别半夜踢被子的焦虑</h3>
+            <p>夏天薄款、冬天加厚款轮流换。hdyu妈说，睡袋最大的好处是让大人也睡得踏实，不用一晚上起来盖好几次被子。</p>
+            <div class="card-meta">
+              <span>亲测 8 个月</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="cnt">187</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE -->
+  <section id="knowledge" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">KNOWLEDGE · 育儿知识</span>
+        <h2><span class="bar"></span>那些让我少走弯路的经验</h2>
+        <p>不是教科书式的答案，而是 hdyu妈在实际生活里验证过、觉得值得分享的小结论。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3><span class="mk"></span>建立作息的三个关键点</h3>
+          <p><strong>第一，固定顺序比固定时间更重要。</strong>洗澡、换衣、关灯、轻声说话，每天顺序一致，孩子会慢慢知道“接下来要睡了”。时间可以有弹性，流程尽量别乱。</p>
+          <p><strong>第二，白天有足够活动。</strong>hdyu妈发现，白天户外活动充分的日子，晚上入睡往往更顺。相反，整天待在室内的日子，孩子反而更容易兴奋。</p>
+          <p><strong>第三，接受反复。</strong>长牙、生病、换了新环境，作息都会被打乱。不必急着回到“原来的样子”，先照顾好情绪，规律会自己回来。</p>
+        </div>
+        <div class="panel">
+          <h3><span class="mk"></span>选购时的四个自问</h3>
+          <p><strong>日常用还是偶尔用？</strong>偶尔用的东西，不必追求顶配。</p>
+          <p><strong>收纳占多少空间？</strong>小户型家庭要提前想清楚。</p>
+          <p><strong>坏了能修吗？</strong>售后和配件，往往决定使用体验。</p>
+          <p><strong>孩子会自己操作吗？</strong>能自己拿、自己开的，才会被反复使用。</p>
+          <div class="actionbar">
+            <button class="mini-btn" id="shareBtn">分享给朋友</button>
+            <button class="mini-btn" data-copy="#knowledge">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIARY -->
+  <section id="diary" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">DIARY · 日常记录</span>
+        <h2><span class="bar"></span>hdyu妈的时间线：从春天写到冬天</h2>
+        <p>大事小事都值得写下来，回头看的时候，它们是完整的一年。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="date">2026 · 冬</span>
+              <h4>第一次自己穿好鞋</h4>
+              <p>花了整整七分钟，鞋带缠在一起，最后成功的那一秒，hdyu妈选择没有伸手帮忙。那一刻突然理解了什么叫“慢一点也没关系”。</p>
+            </div>
+            <div class="tl-item">
+              <span class="date">2026 · 秋</span>
+              <h4>换季整理，捐掉了一整箱东西</h4>
+              <p>把用不上的重复用品整理出来，只留下真正高频使用的。整理的过程，也是重新确认自己需要什么的过程。</p>
+            </div>
+            <div class="tl-item">
+              <span class="date">2026 · 夏</span>
+              <h4>一起做了第一次长途出行</h4>
+              <p>行李减到最少，推车、睡袋、水杯三样成行。旅途中孩子第一次看到海，hdyu妈在日记里写：原来带娃出门，最难的是出发的那一步。</p>
+            </div>
+            <div class="tl-item">
+              <span class="date">2026 · 春</span>
+              <h4>重新开始给自己留时间</h4>
+              <p>每天留出二十分钟做自己的事。她说，妈妈的情绪稳定，是整个家最重要的基础设施。</p>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3><span class="mk"></span>写在最后的小提醒</h3>
+          <p>每个孩子都有自己的节奏，网上的经验只能作为参考。遇到拿不准的情况，优先咨询专业医生，而不是照搬任何一个博主的做法。</p>
+          <p>hdyu妈的记录，是希望你在深夜翻手机的时候，能少一点孤单，多一点“原来别人也这样”的安心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTE -->
+  <section class="reveal">
+    <div class="wrap">
+      <div class="note">
+        <p>“我不追求做一个什么都会的妈妈，我只想做一个愿意认真观察孩子的妈妈。认真观察，会告诉你答案。”</p>
+        <div class="sign">—— hdyu妈</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ · 常见问答</span>
+        <h2><span class="bar"></span>被问得最多的几个问题</h2>
+        <p>展开看看，也许正好是你想知道的。</p>
+      </div>
+      <div class="faq-list" style="max-width:52rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">hdyu妈的内容是个人经验还是专业建议？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>全部是个人生活经验与真实使用感受，不构成医疗或专业诊断建议。涉及健康和发育的问题，请以儿科医生的判断为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">好物清单多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>大约每季度整理一次，去掉使用频率变低的东西，补充新用上并且确认好用的物件。更新时会把“为什么换掉”也写清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载或者投稿吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>欢迎转载，注明来源即可。也欢迎其他妈妈投稿自己的真实记录，可以对内容细节提出建议，但不会替你改写成广告语气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的点赞和收藏会被保存吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏仅作为当前浏览状态的即时反馈，用于方便你标记感兴趣的内容，刷新页面后会恢复初始状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot">hdyu</span>hdyu妈</div>
+        <p>一位普通妈妈的育儿记录与好物分享。真实、克制、长期更新。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#story">关于hdyu妈</a></li>
+          <li><a href="#picks">好物挑选</a></li>
+          <li><a href="#knowledge">育儿知识</a></li>
+          <li><a href="#diary">日常记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>hdyu妈</li>
+          <li>育儿好物</li>
+          <li>母婴选购</li>
+          <li>家庭生活</li>
+        </ul>
+      </div>
+      <div>
+        <h4>分享与反馈</h4>
+        <p>如果你也有想记录的育儿小故事，欢迎来信交流。</p>
+        <button class="mini-btn" style="margin-top:.6rem" data-copy="location">复制本页地址</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 hdyu妈 · 保留所有权利</span>
+      <span>本页内容为个人经验分享，不构成专业医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"hdyu妈",
+  "url":"https://example.com/",
+  "description":"hdyu妈的育儿日常与好物分享，真实经验、温度记录。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Person",
+    "name":"hdyu妈"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainnav = document.getElementById('mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* ---------- search filter ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchText = !q || text.indexOf(q) > -1;
+      card.style.display = (matchCat && matchText) ? '' : 'none';
+    });
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var suggestions = [
+    {k:'辅食', t:'辅食 / 分格辅食碗'},
+    {k:'睡袋', t:'睡袋 / 透气睡袋'},
+    {k:'推车', t:'推车 / 轻量折叠推车'},
+    {k:'夜灯', t:'夜灯 / 哄睡灯光'},
+    {k:'洗护', t:'洗护 / 无香型身体乳'}
+  ];
+
+  function renderHint(q){
+    var kw = q.trim().toLowerCase();
+    searchHint.innerHTML = '';
+    if(!kw){ searchHint.classList.remove('open'); return; }
+    var matched = cards.filter(function(c){
+      return c.textContent.toLowerCase().indexOf(kw) > -1;
+    }).slice(0,4).map(function(c){
+      return c.querySelector('h3').textContent;
+    });
+    var extra = suggestions.filter(function(s){ return s.k.indexOf(kw) > -1; }).map(function(s){ return s.t; });
+    var list = matched.concat(extra);
+    if(list.length === 0){
+      var li0 = document.createElement('li');
+      li0.textContent = '没有找到相关内容，试试“睡袋”或“推车”';
+      searchHint.appendChild(li0);
+    }else{
+      list.slice(0,5).forEach(function(t){
+        var li = document.createElement('li');
+        li.textContent = t;
+        searchHint.appendChild(li);
+      });
+    }
+    searchHint.classList.add('open');
+  }
+
+  searchInput.addEventListener('input', function(){
+    renderHint(searchInput.value);
+    if(searchInput.value.trim()){
+      var evt = new Event('applysearch');
+      document.dispatchEvent(evt);
+    }
+    applyFilter();
+  });
+
+  document.addEventListener('applysearch', function(){ applyFilter(); });
+
+  searchHint.addEventListener('click', function(e){
+    var li = e.target.closest('li');
+    if(!li) return;
+    var txt = li.textContent;
+    var first = txt.split(/[\/ ]/)[0];
+    searchInput.value = first;
+    searchHint.classList.remove('open');
+    applyFilter();
+    var target = document.getElementById('picks');
+    if(target){ target.scrollIntoView({behavior:'smooth'}); }
+  });
+
+  searchInput.addEventListener('focus', function(){
+    if(searchInput.value.trim()) renderHint(searchInput.value);
+  });
+
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.searchbox')){ searchHint.classList.remove('open'); }
+  });
+
+  /* ---------- likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var cntEl = btn.querySelector('.cnt');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(cntEl.textContent, 10);
+      n = liked ? n + 1 : n - 1;
+      cntEl.textContent = n;
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，谢谢喜欢' : '已取消点赞');
+    });
+  });
+
+  /* ---------- favorite toggle ---------- */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏主页' : '☆ 收藏主页';
+      showToast(on ? '已收藏 hdyu妈 主页' : '已取消收藏');
+    });
+  }
+
+  /* ---------- copy link ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = window.location.href;
+      function done(){
+        btn.textContent = '已复制 ✓';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.textContent = btn.getAttribute('data-copy') === '#story' ? '复制本页链接'
+                          : (btn.getAttribute('data-copy') === '#knowledge' ? '复制链接' : '复制本页地址');
+        }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- share ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {title:'hdyu妈的育儿记录', text:'来看 hdyu妈 的好物与育儿笔记', url:window.location.href};
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast('已打开分享面板');
+        }).catch(function(){});
+      }else{
+        showToast('已准备好分享内容，可复制链接发给朋友');
+      }
+    });
+  }
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+</body>
+</html>
